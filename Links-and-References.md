@@ -1,1 +1,1 @@
-Model selection algorithms LASSO and Dantzig Selector used in RBADT can be 
+More detailed information about the tool's architecture, functionality and the algorithms can be found in the DICE [deliverable D4.3](http://wp.doc.ic.ac.uk/dice-h2020/wp-content/uploads/sites/75/2016/08/D4.3-Quality-anomaly-detection-and-trace-checking-tools-Initial-version.pdf)
